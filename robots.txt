@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.openbtk.ai/sitemap.xml
+Sitemap: https://www.openbtk.ai/openbtk-core/dev/sitemap.xml
