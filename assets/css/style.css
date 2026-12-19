@@ -831,3 +831,7 @@ main > .section:nth-of-type(even) { background: var(--bg-base-alt); }
 .cta-band .btn-secondary { background: rgba(255, 255, 255, 0.12); color: #fff; border-color: rgba(255, 255, 255, 0.35); }
 .cta-band .btn-primary { background: #fff; color: #4c1d95; }
 @media (max-width: 560px) { .cta-band { padding: 2rem 1.25rem; } }
+
+/* Footer social links */
+.footer-col a.social-link { display: flex; align-items: center; gap: 0.5rem; }
+.social-ico { width: 16px; height: 16px; flex: none; }
