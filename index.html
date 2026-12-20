@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Openbtk.ai · Open-source toolkit for reliable biomedical AI</title>
-  <meta name="description" content="Openbtk.ai is the open-source toolkit for developers building reliable AI applications in healthcare and life sciences. openbtk (v0.7, Apache 2.0) provides clinical data ingestion, PHI de-identification, retrieval-augmented generation with citations, LLM guardrails and a record of every run." />
+  <meta name="description" content="Openbtk.ai is the open-source toolkit for developers building reliable AI applications in healthcare and life sciences. openbtk (v1.0, Apache 2.0) provides clinical data ingestion, PHI de-identification, retrieval-augmented generation with citations, LLM guardrails and a record of every run." />
   <link rel="canonical" href="https://www.openbtk.ai/" />
   <meta property="og:site_name" content="Openbtk.ai" />
   <meta property="og:title" content="Openbtk.ai · Open-source toolkit for reliable biomedical AI" />
@@ -30,7 +30,7 @@
     "codeRepository": "https://github.com/openbtk/openbtk-core",
     "programmingLanguage": "Python",
     "license": "https://www.apache.org/licenses/LICENSE-2.0",
-    "version": "0.7.0",
+    "version": "1.0.1",
     "url": "https://www.openbtk.ai/",
     "publisher": { "@type": "Organization", "name": "Openbtk.ai", "url": "https://www.openbtk.ai/", "logo": "https://www.openbtk.ai/assets/logo.png", "sameAs": ["https://github.com/openbtk", "https://x.com/Openbtk", "https://www.instagram.com/openbtk.ai/", "https://www.youtube.com/@openbtk-ai"] }
   }
@@ -61,7 +61,7 @@
   <main>
     <section class="hero">
       <img class="hero-bg" src="/assets/hero-bg.svg?v=2" alt="" aria-hidden="true" />
-      <div class="badge"><span class="badge-dot"></span> openbtk v0.7 · Apache 2.0</div>
+      <div class="badge"><span class="badge-dot"></span> openbtk v1.0 · Apache 2.0</div>
       <h1 style="text-wrap:balance">Open-source toolkit for building reliable biomedical AI applications.</h1>
       <p class="subtitle">For developers building AI applications in healthcare and life sciences. De-identify patient data, connect FHIR, HL7 v2 and OMOP, ground answers in their sources and guard LLM outputs, with a record of every run. openbtk is a tested, open-source Python toolkit.</p>
       <div class="btn-group">
@@ -76,7 +76,7 @@
         <div class="section-head">
           <div class="eyebrow">openbtk</div>
           <h2>openbtk capabilities</h2>
-          <p>Generally available in v0.7 on PyPI. Every capability is covered by automated tests in continuous integration (CI).</p>
+          <p>Stable in v1.0 on PyPI: one install for every feature, a frozen public API and semantic versioning. Every capability is covered by automated tests in continuous integration (CI).</p>
         </div>
         <div class="grid grid-4">
           <div class="card">
@@ -127,7 +127,7 @@
             <p>documented quick start executed on every change</p>
           </div>
         </div>
-        <p class="note"><strong>Current limitations.</strong> openbtk is pre-1.0. Benchmarks use synthetic data and i2b2/n2c2 evaluation is pending. The default recognizer does not detect personal names; enable the NER recognizer where names are present. See the <a href="https://github.com/openbtk/openbtk-core#readme" target="_blank" rel="noopener">README</a> for details.</p>
+        <p class="note"><strong>Current limitations.</strong> The figures above use a synthetic corpus. The i2b2/n2c2 benchmark cannot be run because registration for that corpus is closed, so v1.0 also publishes a reproducible result on the open MEDDOCAN corpus; that corpus is Spanish, so it is not an English accuracy claim. The default recognizer does not detect personal names; enable the NER recognizer where names are present. openbtk supports Python 3.12. See the <a href="https://www.openbtk.ai/openbtk-core/latest/benchmarks/" target="_blank" rel="noopener">benchmarks page</a> for details.</p>
       </div>
     </section>
 
@@ -240,12 +240,12 @@
         <div class="section-head">
           <div class="eyebrow">Get started</div>
           <h2>Deploy an auditable pipeline in minutes</h2>
-          <p>Install the clinical-text extra, configure a pipeline over your notes, and retain the RunManifest from each run as audit evidence.</p>
+          <p>Install openbtk on Python 3.12, configure a pipeline over your notes, and retain the RunManifest from each run as audit evidence.</p>
         </div>
         <div class="code-wrap">
           <div class="code-block">
             <div class="code-block-head"><span>shell</span><button class="copy-btn" type="button">Copy</button></div>
-            <pre><code>pip install <span class="tok-str">"openbtk[text]"</span></code></pre>
+            <pre><code>pip install openbtk</code></pre>
           </div>
           <div class="code-block" style="margin-top:1rem;">
             <div class="code-block-head"><span>python</span><button class="copy-btn" type="button">Copy</button></div>
