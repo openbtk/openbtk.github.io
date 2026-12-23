@@ -835,3 +835,6 @@ main > .section:nth-of-type(even) { background: var(--bg-base-alt); }
 /* Footer social links */
 .footer-col a.social-link { display: flex; align-items: center; gap: 0.5rem; }
 .social-ico { width: 16px; height: 16px; flex: none; }
+
+/* Integrations trademark notice */
+.trademark-note { max-width: 820px; margin: 1.75rem auto 0; text-align: center; font-size: 0.78rem; line-height: 1.6; color: var(--text-faint); }
