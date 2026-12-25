@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Openbtk.ai · Open-source toolkit for reliable biomedical AI</title>
-  <meta name="description" content="Openbtk.ai is the open-source toolkit for developers building reliable AI applications in healthcare and life sciences. openbtk (v1.0, Apache 2.0) provides clinical data ingestion, PHI de-identification, retrieval-augmented generation with citations, LLM guardrails and a record of every run." />
+  <meta name="description" content="Openbtk.ai is the open-source toolkit for developers building reliable AI applications in healthcare and life sciences. openbtk (v1.1, Apache 2.0) provides clinical data ingestion, PHI de-identification, retrieval-augmented generation with citations, LLM guardrails and a record of every run." />
   <link rel="canonical" href="https://www.openbtk.ai/" />
   <meta property="og:site_name" content="Openbtk.ai" />
   <meta property="og:title" content="Openbtk.ai · Open-source toolkit for reliable biomedical AI" />
@@ -30,7 +30,7 @@
     "codeRepository": "https://github.com/openbtk/openbtk-core",
     "programmingLanguage": "Python",
     "license": "https://www.apache.org/licenses/LICENSE-2.0",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "url": "https://www.openbtk.ai/",
     "publisher": { "@type": "Organization", "name": "Openbtk.ai", "url": "https://www.openbtk.ai/", "logo": "https://www.openbtk.ai/assets/logo.png", "sameAs": ["https://github.com/openbtk", "https://x.com/Openbtk", "https://www.instagram.com/openbtk.ai/", "https://www.youtube.com/@openbtk-ai"] }
   }
@@ -62,7 +62,7 @@
   <main>
     <section class="hero">
       <img class="hero-bg" src="/assets/hero-bg.svg?v=2" alt="" aria-hidden="true" />
-      <div class="badge"><span class="badge-dot"></span> openbtk v1.0 · Apache 2.0</div>
+      <div class="badge"><span class="badge-dot"></span> openbtk v1.1 · Apache 2.0</div>
       <h1 style="text-wrap:balance">Open-source toolkit for building reliable biomedical AI applications.</h1>
       <p class="subtitle">For developers building AI applications in healthcare and life sciences. De-identify patient data, connect FHIR, HL7 v2 and OMOP, ground answers in their sources and guard LLM outputs, with a record of every run. openbtk is a tested, open-source Python toolkit.</p>
       <div class="btn-group">
@@ -77,7 +77,7 @@
         <div class="section-head">
           <div class="eyebrow">openbtk</div>
           <h2>openbtk capabilities</h2>
-          <p>Stable in v1.0 on PyPI: one install for every feature, a frozen public API and semantic versioning. Every capability is covered by automated tests in continuous integration (CI).</p>
+          <p>Stable since v1.0 and on PyPI: one install for every feature, a frozen public API and semantic versioning. Every capability is covered by automated tests in continuous integration (CI).</p>
         </div>
         <div class="grid grid-4">
           <div class="card">
@@ -110,7 +110,7 @@
           </div>
           <div class="card">
             <h4>Evaluation and orchestration</h4>
-            <p>De-identification scoring, retrieval metrics, a CLI, and LangChain and LangGraph adapters.</p>
+            <p>De-identification scoring, retrieval metrics, a CLI, and adapters for LangChain, LangGraph, LlamaIndex, CrewAI and Google ADK.</p>
           </div>
         </div>
 
@@ -137,12 +137,12 @@
         <div class="section-head">
           <div class="eyebrow">Integrations</div>
           <h2>Fits the stack you already run</h2>
-          <p>openbtk v1.0 includes adapters and providers for these frameworks, model providers, vector stores, health data standards and terminologies, all in one install.</p>
+          <p>openbtk v1.1 includes adapters and providers for these frameworks, model providers, vector stores, health data standards and terminologies, all in one install.</p>
         </div>
         <div class="grid grid-2">
           <div class="card">
             <h4>Agent frameworks</h4>
-            <ul class="chip-list"><li>LangChain</li><li>LangGraph</li></ul>
+            <ul class="chip-list"><li>LangChain</li><li>LangGraph</li><li>LlamaIndex</li><li>CrewAI</li><li>Google ADK</li></ul>
           </div>
           <div class="card">
             <h4>Model providers</h4>
@@ -157,6 +157,33 @@
             <ul class="chip-list"><li>HL7&reg; FHIR&reg; R4</li><li>HL7&reg; Version 2</li><li>OMOP CDM</li><li>UMLS</li></ul>
           </div>
         </div>
+        <div class="section-head mt-lg" id="agent-tutorials">
+          <h3>Build AI agents with openbtk</h3>
+          <p>Step-by-step notebooks for each framework. Every one runs offline on synthetic data and is executed in CI on every change.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="card">
+            <h4>LangChain and LangGraph</h4>
+            <p>Use openbtk components as Runnables, a vector store and a node in a graph.</p>
+            <a class="product-card-link" href="https://github.com/openbtk/openbtk-core/blob/main/notebooks/08_langchain_and_langgraph.ipynb" target="_blank" rel="noopener" aria-label="Open the LangChain and LangGraph tutorial">Open tutorial →</a>
+          </div>
+          <div class="card">
+            <h4>LlamaIndex</h4>
+            <p>Wrap an openbtk loader and chunker, then retrieve from FAISS and answer through LlamaIndex.</p>
+            <a class="product-card-link" href="https://github.com/openbtk/openbtk-core/blob/main/notebooks/09_llama_index.ipynb" target="_blank" rel="noopener" aria-label="Open the LlamaIndex tutorial">Open tutorial →</a>
+          </div>
+          <div class="card">
+            <h4>CrewAI</h4>
+            <p>Give an agent in your crew de-identification and guardrail tools it can call.</p>
+            <a class="product-card-link" href="https://github.com/openbtk/openbtk-core/blob/main/notebooks/10_crewai.ipynb" target="_blank" rel="noopener" aria-label="Open the CrewAI tutorial">Open tutorial →</a>
+          </div>
+          <div class="card">
+            <h4>Google ADK</h4>
+            <p>Connect an openbtk model provider to an agent, and add de-identification and guardrail tools.</p>
+            <a class="product-card-link" href="https://github.com/openbtk/openbtk-core/blob/main/notebooks/11_google_adk.ipynb" target="_blank" rel="noopener" aria-label="Open the Google ADK tutorial">Open tutorial →</a>
+          </div>
+        </div>
+        <p class="partner-note" style="margin-top:1.5rem;text-align:center;"><a href="https://www.openbtk.ai/openbtk-core/latest/tutorials/" target="_blank" rel="noopener">See all eleven tutorials</a></p>
         <p class="trademark-note">Product names are trademarks of their respective owners and are used only to identify the software openbtk integrates with; their use does not imply affiliation, sponsorship or endorsement. HL7&reg; and FHIR&reg; are the registered trademarks of Health Level Seven International, and their use does not constitute endorsement by HL7.</p>
       </div>
     </section>
