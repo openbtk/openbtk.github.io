@@ -127,13 +127,11 @@ p { margin: 0 0 1rem; }
 }
 
 .brand-word {
-  font-size: 1.3rem;
-  font-weight: 500;
-  background: var(--accent-gradient);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  letter-spacing: -0.01em;
+  display: block;
+  width: 125px;
+  height: 28px;
+  flex-shrink: 0;
+  transform: translateY(1.5px); /* line the capital up with the icon */
 }
 
 .nav-links {
