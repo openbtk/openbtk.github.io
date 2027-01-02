@@ -297,6 +297,20 @@ p { margin: 0 0 1rem; }
   margin-right: auto;
 }
 
+.hero .name-meaning {
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--text-secondary, #475569);
+  margin: 0 auto 1.1rem;
+}
+.hero .name-meaning b {
+  font-weight: 700;
+  background: linear-gradient(120deg, #2563eb, #7c3aed);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .hero .subtitle {
   font-size: 1.15rem;
   color: var(--text-dim);
